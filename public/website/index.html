@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vision UI Dashboard - A futuristic dark glassmorphism attendance dashboard">
+    <meta name="author" content="Vision UI">
+    <title>Vision UI Dashboard - Attendance Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">VISION UI FREE</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"/>
+                            <rect x="14" y="3" width="7" height="7"/>
+                            <rect x="14" y="14" width="7" height="7"/>
+                            <rect x="3" y="14" width="7" height="7"/>
+                        </svg>
+                    </div>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3h18v18H3zM3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <span>Tables</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <span>Billing</span>
+                </a>
+                
+                <div class="nav-section-title">ACCOUNT PAGES</div>
+                
+                <a href="#" class="nav-item">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+                            <polyline points="10 17 15 12 10 7"/>
+                            <line x1="15" y1="12" x2="3" y2="12"/>
+                        </svg>
+                    </div>
+                    <span>Sign In</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="8.5" cy="7" r="4"/>
+                            <line x1="20" y1="8" x2="20" y2="14"/>
+                            <line x1="23" y1="11" x2="17" y2="11"/>
+                        </svg>
+                    </div>
+                    <span>Sign Up</span>
+                </a>
+            </nav>
+            
+            <!-- Help Card -->
+            <div class="help-card">
+                <div class="help-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                </div>
+                <p class="help-text">Need help?</p>
+                <p class="help-subtext">Please check our docs</p>
+                <button class="help-btn">DOCUMENTATION</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="breadcrumb">
+                    <span class="breadcrumb-item">Pages</span>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Dashboard</span>
+                </div>
+                <h1 class="page-title">Dashboard</h1>
+            </header>
+
+            <!-- Stats Cards Row -->
+            <section class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Total classes</p>
+                        <p class="stat-value primary">1,465</p>
+                    </div>
+                    <div class="stat-icon icon-primary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Total subjects</p>
+                        <p class="stat-value success">5</p>
+                    </div>
+                    <div class="stat-icon icon-success">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Total labs</p>
+                        <p class="stat-value warning">2</p>
+                    </div>
+                    <div class="stat-icon icon-warning">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 18h8"/>
+                            <path d="M3 22h18"/>
+                            <path d="M14 22a7 7 0 1 0 0-14h-1"/>
+                            <path d="M9 14h2"/>
+                            <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/>
+                            <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Additional Subjects</p>
+                        <p class="stat-value info">2</p>
+                    </div>
+                    <div class="stat-icon icon-info">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                            <line x1="12" y1="6" x2="12" y2="12"/>
+                            <line x1="9" y1="9" x2="15" y2="9"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Grid -->
+            <section class="main-grid">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- Student Info Card -->
+                    <div class="glass-card student-info-card">
+                        <div class="student-details">
+                            <h2 class="student-name">Palla karthik</h2>
+                            <p class="student-meta">Class: CSE-6/08</p>
+                            <p class="student-meta">Roll No: 324506402449</p>
+                            <p class="student-meta">Semester: 2-2</p>
+                        </div>
+                        <div class="student-logo">
+                            <svg viewBox="0 0 100 100" class="feather-logo">
+                                <defs>
+                                    <linearGradient id="featherGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="hsl(180, 100%, 50%)"/>
+                                        <stop offset="50%" stop-color="hsl(200, 100%, 50%)"/>
+                                        <stop offset="100%" stop-color="hsl(220, 100%, 60%)"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="50" rx="35" ry="45" fill="url(#featherGradient)" opacity="0.3"/>
+                                <ellipse cx="45" cy="55" rx="25" ry="35" fill="url(#featherGradient)" opacity="0.5"/>
+                                <ellipse cx="40" cy="60" rx="15" ry="25" fill="url(#featherGradient)" opacity="0.7"/>
+                                <path d="M50 20 Q45 50 50 80" stroke="hsl(180, 100%, 50%)" stroke-width="2" fill="none"/>
+                                <path d="M50 30 Q35 45 30 55" stroke="hsl(180, 100%, 50%)" stroke-width="1.5" fill="none" opacity="0.7"/>
+                                <path d="M50 40 Q38 52 33 62" stroke="hsl(180, 100%, 50%)" stroke-width="1.5" fill="none" opacity="0.7"/>
+                                <path d="M50 50 Q40 60 35 70" stroke="hsl(180, 100%, 50%)" stroke-width="1.5" fill="none" opacity="0.7"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Attendance Overview Chart -->
+                    <div class="glass-card chart-card">
+                        <div class="chart-header">
+                            <h3 class="card-title">Attendance Overview</h3>
+                            <span class="chart-badge positive">+5%</span>
+                        </div>
+                        <div class="chart-container">
+                            <svg viewBox="0 0 400 150" class="area-chart">
+                                <defs>
+                                    <linearGradient id="areaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="hsl(180, 100%, 50%)" stop-opacity="0.4"/>
+                                        <stop offset="100%" stop-color="hsl(180, 100%, 50%)" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0 120 L50 100 L100 80 L150 90 L200 60 L250 70 L300 40 L350 50 L400 30 L400 150 L0 150 Z" fill="url(#areaGradient)"/>
+                                <path d="M0 120 L50 100 L100 80 L150 90 L200 60 L250 70 L300 40 L350 50 L400 30" fill="none" stroke="hsl(180, 100%, 50%)" stroke-width="2"/>
+                            </svg>
+                            <div class="chart-labels">
+                                <span>Jan</span>
+                                <span>Feb</span>
+                                <span>Mar</span>
+                                <span>Apr</span>
+                                <span>May</span>
+                                <span>Jun</span>
+                                <span>Jul</span>
+                                <span>Aug</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Middle Column -->
+                <div class="middle-column">
+                    <!-- Subjects Card -->
+                    <div class="glass-card subjects-card">
+                        <h3 class="card-title">Subjects</h3>
+                        <ul class="subjects-list">
+                            <li><span class="subject-code">DBMS</span> - database management systems</li>
+                            <li><span class="subject-code">DAA</span> - design and analysis of algorithms</li>
+                            <li><span class="subject-code">MP</span> - Microprocessors</li>
+                            <li><span class="subject-code">FLAT</span> - Formal languages & automaton theory</li>
+                            <li><span class="subject-code">ME</span> - Managerial Economics</li>
+                        </ul>
+                    </div>
+
+                    <!-- Attendance Calculator -->
+                    <div class="glass-card calculator-card">
+                        <h3 class="card-title">Attendance Calculator</h3>
+                        <div class="calculator-content">
+                            <div class="calculator-stats">
+                                <div class="mini-stat-card">
+                                    <p class="mini-stat-label">Total classes</p>
+                                    <p class="mini-stat-value">1,465</p>
+                                </div>
+                                <div class="mini-stat-card">
+                                    <p class="mini-stat-label">No of classes attended</p>
+                                    <p class="mini-stat-value">1,465</p>
+                                </div>
+                            </div>
+                            <div class="progress-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(222, 30%, 20%)" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="46" fill="none" stroke="url(#progressGradient)" stroke-width="8" 
+                                            stroke-dasharray="289.02" stroke-dashoffset="92.49" stroke-linecap="round"
+                                            transform="rotate(-90 50 50)"/>
+                                    <defs>
+                                        <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="hsl(145, 80%, 50%)"/>
+                                            <stop offset="100%" stop-color="hsl(145, 80%, 40%)"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="progress-text">
+                                    <span class="progress-value">68%</span>
+                                    <span class="progress-label">percentage</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="right-column">
+                    <!-- Minimum Attendance Card -->
+                    <div class="glass-card min-attendance-card">
+                        <h3 class="card-title">Minimum Attendance Required</h3>
+                        <div class="bar-chart-container">
+                            <svg viewBox="0 0 400 200" class="bar-chart">
+                                <g class="y-axis">
+                                    <text x="20" y="20">12</text>
+                                    <text x="20" y="50">10</text>
+                                    <text x="20" y="80">8</text>
+                                    <text x="20" y="110">6</text>
+                                    <text x="20" y="140">4</text>
+                                    <text x="20" y="170">2</text>
+                                    <text x="20" y="195">0</text>
+                                </g>
+                                <g class="bars">
+                                    <rect x="40" y="45" width="20" height="150" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="70" y="75" width="20" height="120" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="100" y="55" width="20" height="140" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="130" y="95" width="20" height="100" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="160" y="65" width="20" height="130" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="190" y="85" width="20" height="110" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="220" y="55" width="20" height="140" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="250" y="75" width="20" height="120" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="280" y="45" width="20" height="150" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="310" y="95" width="20" height="100" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="340" y="65" width="20" height="130" fill="url(#barGradient)" rx="4"/>
+                                    <rect x="370" y="85" width="20" height="110" fill="url(#barGradient)" rx="4"/>
+                                </g>
+                                <defs>
+                                    <linearGradient id="barGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="hsl(180, 100%, 50%)"/>
+                                        <stop offset="100%" stop-color="hsl(220, 100%, 60%)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="bar-labels">
+                                <span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span>
+                                <span>W7</span><span>W8</span><span>W9</span><span>W10</span><span>W11</span><span>W12</span>
+                            </div>
+                        </div>
+                        
+                        <div class="attendance-info">
+                            <p class="info-main">Your current attendance is <span class="highlight">68%</span></p>
+                            <p class="info-sub">Minimum attendance required is <span class="highlight">75%</span></p>
+                        </div>
+                        
+                        <div class="subject-stats-grid">
+                            <div class="subject-stat">
+                                <div class="subject-stat-icon icon-blue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                        <path d="M3 5V19A9 3 0 0 0 21 19V5"/>
+                                        <path d="M3 12A9 3 0 0 0 21 12"/>
+                                    </svg>
+                                </div>
+                                <div class="subject-stat-info">
+                                    <span class="subject-stat-code">DBMS</span>
+                                    <div class="subject-stat-counts">
+                                        <span class="attended">45</span> / <span class="to-attend">12</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="subject-stat">
+                                <div class="subject-stat-icon icon-green">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                                    </svg>
+                                </div>
+                                <div class="subject-stat-info">
+                                    <span class="subject-stat-code">DAA</span>
+                                    <div class="subject-stat-counts">
+                                        <span class="attended">38</span> / <span class="to-attend">8</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="subject-stat">
+                                <div class="subject-stat-icon icon-orange">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="4" y="4" width="16" height="16" rx="2"/>
+                                        <rect x="9" y="9" width="6" height="6"/>
+                                        <line x1="9" y1="1" x2="9" y2="4"/>
+                                        <line x1="15" y1="1" x2="15" y2="4"/>
+                                        <line x1="9" y1="20" x2="9" y2="23"/>
+                                        <line x1="15" y1="20" x2="15" y2="23"/>
+                                        <line x1="20" y1="9" x2="23" y2="9"/>
+                                        <line x1="20" y1="14" x2="23" y2="14"/>
+                                        <line x1="1" y1="9" x2="4" y2="9"/>
+                                        <line x1="1" y1="14" x2="4" y2="14"/>
+                                    </svg>
+                                </div>
+                                <div class="subject-stat-info">
+                                    <span class="subject-stat-code">MP</span>
+                                    <div class="subject-stat-counts">
+                                        <span class="attended">42</span> / <span class="to-attend">15</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="subject-stat">
+                                <div class="subject-stat-icon icon-purple">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="18" cy="18" r="3"/>
+                                        <circle cx="6" cy="6" r="3"/>
+                                        <path d="M13 6h3a2 2 0 0 1 2 2v7"/>
+                                        <line x1="6" y1="9" x2="6" y2="21"/>
+                                    </svg>
+                                </div>
+                                <div class="subject-stat-info">
+                                    <span class="subject-stat-code">FLAT</span>
+                                    <div class="subject-stat-counts">
+                                        <span class="attended">36</span> / <span class="to-attend">10</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="subject-stat">
+                                <div class="subject-stat-icon icon-cyan">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="12" y1="1" x2="12" y2="23"/>
+                                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                    </svg>
+                                </div>
+                                <div class="subject-stat-info">
+                                    <span class="subject-stat-code">ME</span>
+                                    <div class="subject-stat-counts">
+                                        <span class="attended">40</span> / <span class="to-attend">5</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Attendance Table Section -->
+            <section class="table-section">
+                <div class="glass-card table-card">
+                    <h3 class="card-title">Attendance Table</h3>
+                    <div class="table-wrapper">
+                        <table class="attendance-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>DBMS</th>
+                                    <th>DAA</th>
+                                    <th>MP</th>
+                                    <th>FLAT</th>
+                                    <th>ME</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="week-header" data-week="1">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 1
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 19 MON</td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 20 TUE</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 21 WED</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 22 THUR</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 23 FRI</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-1">
+                                    <td>Jan 24 SAT</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                </tr>
+                                
+                                <tr class="week-header" data-week="2">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 2
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 26 MON</td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 27 TUE</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 28 WED</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 29 THUR</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 30 FRI</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                </tr>
+                                <tr class="day-row week-2 hidden">
+                                    <td>Jan 31 SAT</td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="3">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 3
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="4">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 4
+                                    </td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="5">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 5
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="6">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 6
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="7">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 7
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="8">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 8
+                                    </td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="9">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 9
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="10">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 10
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="11">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 11
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="12">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 12
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+
+                                <tr class="week-header" data-week="13">
+                                    <td class="week-toggle">
+                                        <span class="toggle-icon">▶</span>
+                                        Week 13
+                                    </td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon absent">✗</span></td>
+                                    <td><span class="status-icon present">✓</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                    <td><span class="status-icon">-</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // Toggle week rows
+        document.querySelectorAll('.week-header').forEach(header => {
+            header.addEventListener('click', function() {
+                const week = this.dataset.week;
+                const dayRows = document.querySelectorAll(`.week-${week}`);
+                const toggleIcon = this.querySelector('.toggle-icon');
+                
+                dayRows.forEach(row => {
+                    row.classList.toggle('hidden');
+                });
+                
+                toggleIcon.textContent = toggleIcon.textContent === '▶' ? '▼' : '▶';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: attendx-backend
+    runtime: python
+    root: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn main:app -w 2 -k uvicorn.workers.UvicornWorker --bind 0.0.0.0:$PORT
+    envVars:
+      - key: DB_ENGINE
+        value: "mysql"
+      - key: DB_HOST
+        value: "crossover.proxy.rlwy.net"
+      - key: DB_PORT
+        value: "26279"
+      - key: DB_USER
+        value: "root"
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        value: "railway"
+      - key: SQLALCHEMY_CONNECT_TIMEOUT
+        value: "15"
+      - key: LOG_LEVEL
+        value: "INFO"
+    autoDeploy: true
+    maxInstances: 2
+    minInstances: 1
+
+
